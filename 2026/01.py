@@ -1,4 +1,4 @@
-class dayOne():
+class DayOne():
     def read_input(self, filename):
         f = open(filename)
         counts = {}
@@ -23,7 +23,8 @@ class dayOne():
             answer *= number
         print("Part Two:", answer)
 
-day_one = dayOne()
-day_one.read_input('inputs/01.txt')
-day_one.solve_part_one()
-day_one.solve_part_two()
+if __name__ == "__main__":
+    day_one = DayOne()
+    day_one.read_input('inputs/01.txt')
+    day_one.solve_part_one()
+    day_one.solve_part_two()
