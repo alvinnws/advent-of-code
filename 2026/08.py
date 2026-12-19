@@ -43,8 +43,8 @@ class DayEight():
         if x in self.memory:
             return self.memory[x]
         y = x-len(self.seed)
-        n = (math.sqrt(2*y-1.75)+0.5)//1
-        start_extension = ((n-0.5)**2+1.75)//2
+        n = int(math.sqrt(2*y-1.75)+0.5)
+        start_extension = int((n-0.5)**2+1.75)//2
         x_init = 1+(n-1)*2
         ref_x = start_extension-(y-x_init)
         self.memory[x] = self.get_char(ref_x)
